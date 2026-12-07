@@ -404,6 +404,103 @@ header p {
 }
 
 /* =========================================
+   ESTRUCTURA DE LA FICHA
+   ========================================= */
+
+.back-products-button {
+    border: none;
+    background: #174b78;
+    color: white;
+    padding: 11px 18px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.back-products-button:hover {
+    background: #103653;
+}
+
+.product-header {
+    margin-bottom: 25px;
+}
+
+.product-unit-label {
+    display: inline-block;
+    color: #174b78;
+    font-weight: bold;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+.product-image-container {
+    width: 100%;
+    margin-bottom: 30px;
+}
+
+.product-image-placeholder {
+    min-height: 260px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e5e9ee;
+    color: #687482;
+    border-radius: 10px;
+    font-size: 18px;
+}
+
+.product-section {
+    margin-top: 30px;
+}
+
+.product-section h3 {
+    color: #173b5e;
+    font-size: 21px;
+    margin-bottom: 18px;
+}
+
+.product-characteristics {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.characteristic {
+    padding: 20px;
+    background: #f3f5f7;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.characteristic strong {
+    color: #173b5e;
+}
+
+.characteristic span {
+    color: #666;
+    font-size: 14px;
+}
+
+.manufacturing-process,
+.plant-layout-placeholder {
+    padding: 25px;
+    background: #f3f5f7;
+    border-radius: 8px;
+    color: #666;
+    line-height: 1.6;
+}
+
+.plant-layout-placeholder {
+    min-height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* =========================================
    RESPONSIVE
    ========================================= */
 

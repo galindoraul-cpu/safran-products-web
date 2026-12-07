@@ -101,11 +101,14 @@ header p {
 }
 
 
+
 /* =========================================
    IMAGEN
    ========================================= */
 
 .unit-image {
+
+    position: relative;
 
     width: 100%;
 
@@ -113,10 +116,20 @@ header p {
 
     background:
         linear-gradient(
+            rgba(0,0,0,0.25),
+            rgba(0,0,0,0.25)
+        ),
+        linear-gradient(
             135deg,
             #cfd4da,
             #8f969d
         );
+
+    background-size: cover;
+
+    background-position: center;
+
+    background-repeat: no-repeat;
 
     display: flex;
 
@@ -137,13 +150,24 @@ header p {
 }
 
 
+/* NOMBRE ENCIMA DE LA IMAGEN */
+
 .unit-image span {
+
+    position: relative;
+
+    z-index: 2;
 
     color: white;
 
     font-size: 25px;
 
     font-weight: bold;
+
+    text-align: center;
+
+    text-shadow:
+        0 2px 8px rgba(0,0,0,0.8);
 
     writing-mode: vertical-rl;
 
@@ -201,6 +225,7 @@ header p {
 }
 
 
+
 /* =========================================
    UNIDAD MAXIMIZADA
    ========================================= */
@@ -222,6 +247,8 @@ header p {
     filter: brightness(0.8);
 }
 
+
+/* El nombre permanece encima de la imagen */
 
 .units-container.expanded .unit-card.selected .unit-image span {
 
@@ -245,7 +272,6 @@ header p {
 
     pointer-events: auto;
 }
-
 
 /* =========================================
    UNIDADES NO SELECCIONADAS

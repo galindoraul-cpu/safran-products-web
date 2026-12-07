@@ -161,3 +161,19 @@ function cerrarProducto() {
 
 }
 
+// =========================================
+// VOLVER A LA LISTA DE PRODUCTOS
+// =========================================
+
+function volverProductos(event) {
+
+    event.stopPropagation();
+
+    const unidad = event.target.closest(".unit-card");
+
+    const detalles = unidad.querySelector(".product-details");
+
+    detalles.classList.remove("active");
+
+}
+

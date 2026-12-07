@@ -121,6 +121,7 @@ function minimizarUnidad(event) {
 }
 
 
+
 // =========================================
 // SELECCIONAR PRODUCTO
 // =========================================
@@ -129,25 +130,108 @@ function seleccionarProducto(event, producto) {
 
     event.stopPropagation();
 
+    // Identificar la unidad seleccionada
     const unidad = event.target.closest(".unit-card");
 
+    // Identificar su número
+    const tarjetas = Array.from(
+        document.querySelectorAll(".unit-card")
+    );
+
+    const numeroUnidad = tarjetas.indexOf(unidad) + 1;
+
+    // Obtener el panel de información
     const detalles = unidad.querySelector(".product-details");
 
-    const titulo = detalles.querySelector(".product-detail-title");
+    // Actualizar el botón seleccionado
+    const botones = unidad.querySelectorAll(".product-button");
 
-    const descripcion = detalles.querySelector(".product-detail-description");
+    botones.forEach(function(boton) {
+        boton.classList.remove("selected");
+    });
 
-    titulo.textContent = producto;
+    event.target.classList.add("selected");
 
-    descripcion.textContent =
-        "Aquí colocaremos la información detallada de " +
-        producto +
-        ", incluyendo descripción, características, proceso de fabricación y ubicación dentro de la planta.";
+    // Construir la ficha del producto
+    detalles.innerHTML = `
 
+        <div class="product-header">
+
+            <span class="product-unit-label">
+                ${unidades[numeroUnidad].nombre}
+            </span>
+
+            <h2 class="product-detail-title">
+                ${producto}
+            </h2>
+
+            <p class="product-detail-description">
+                Aquí colocaremos la descripción detallada de
+                ${producto}, incluyendo su función dentro de la
+                aeronave y sus características principales.
+            </p>
+
+        </div>
+
+        <div class="product-image-container">
+
+            <div class="product-image-placeholder">
+                Imagen del producto
+            </div>
+
+        </div>
+
+        <section class="product-section">
+
+            <h3>Características del producto</h3>
+
+            <div class="product-characteristics">
+
+                <div class="characteristic">
+                    <strong>Material</strong>
+                    <span>Por definir</span>
+                </div>
+
+                <div class="characteristic">
+                    <strong>Dimensiones</strong>
+                    <span>Por definir</span>
+                </div>
+
+                <div class="characteristic">
+                    <strong>Aplicación</strong>
+                    <span>Por definir</span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="product-section">
+
+            <h3>Proceso de fabricación</h3>
+
+            <div class="manufacturing-process">
+                Información del proceso por definir.
+            </div>
+
+        </section>
+
+        <section class="product-section">
+
+            <h3>Ubicación dentro de la planta</h3>
+
+            <div class="plant-layout-placeholder">
+                Plano de planta por integrar.
+            </div>
+
+        </section>
+
+    `;
+
+    // Mostrar la ficha debajo de los productos
     detalles.classList.add("active");
 
 }
-
 
 // =========================================
 // CERRAR PRODUCTO

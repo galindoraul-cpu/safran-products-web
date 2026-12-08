@@ -179,7 +179,31 @@ header p {
         transform 0.4s ease;
 }
 
+/* IMÁGENES DE LAS UNIDADES DE NEGOCIO */
 
+.a220-image {
+    background-image:
+        linear-gradient(rgba(0,0,0,0.25), rgba(0,0,0,0.40)),
+        url("assets/images/a220.jpg");
+}
+
+.boeing-image {
+    background-image:
+        linear-gradient(rgba(0,0,0,0.25), rgba(0,0,0,0.40)),
+        url("assets/images/boeing.jpg");
+}
+
+.comac-image {
+    background-image:
+        linear-gradient(rgba(0,0,0,0.25), rgba(0,0,0,0.40)),
+        url("assets/images/comac.jpg");
+}
+
+.airbus-image {
+    background-image:
+        linear-gradient(rgba(0,0,0,0.25), rgba(0,0,0,0.40)),
+        url("assets/images/airbus.jpg");
+}
 /* =========================================
    CONTENIDO DE LA UNIDAD
    ========================================= */

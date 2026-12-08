@@ -595,3 +595,29 @@ header p {
     }
 
 }
+/* =================================
+   IDENTIDAD VISUAL CORPORATIVA
+================================= */
+
+body {
+    background-color: #101F35;
+}
+
+/* TÍTULO PRINCIPAL */
+
+header h1 {
+    font-family: 'Barlow Semi Condensed', sans-serif;
+    font-size: 38px;
+    font-weight: 600;
+    color: #FFFFFF;
+    letter-spacing: 0.5px;
+    text-align: center;
+}
+
+/* SUBTÍTULO */
+
+header p {
+    color: #B9C8D9;
+    font-size: 16px;
+    text-align: center;
+}
